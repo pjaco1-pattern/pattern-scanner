@@ -1,0 +1,65 @@
+instruments:
+  - symbol: BTC/USDT
+    instrument_id: BTC
+    asset_class: crypto
+    data_source: ccxt
+    exchange: kraken
+    source_symbol: BTC/USD
+    timeframe_default: 1d
+    active: true
+  - symbol: ETH/USDT
+    instrument_id: ETH
+    asset_class: crypto
+    data_source: ccxt
+    exchange: kraken
+    source_symbol: ETH/USD
+    timeframe_default: 1d
+    active: true
+  - symbol: SOL/USDT
+    instrument_id: SOL
+    asset_class: crypto
+    data_source: ccxt
+    exchange: kraken
+    source_symbol: SOL/USD
+    timeframe_default: 1d
+    active: true
+  - symbol: XRP/USDT
+    instrument_id: XRP
+    asset_class: crypto
+    data_source: ccxt
+    exchange: kraken
+    source_symbol: XRP/USD
+    timeframe_default: 1d
+    active: true
+  - symbol: ADA/USDT
+    instrument_id: ADA
+    asset_class: crypto
+    data_source: ccxt
+    exchange: kraken
+    source_symbol: ADA/USD
+    timeframe_default: 1d
+    active: true
+  - symbol: LINK/USDT
+    instrument_id: LINK
+    asset_class: crypto
+    data_source: ccxt
+    exchange: kraken
+    source_symbol: LINK/USD
+    timeframe_default: 1d
+    active: true
+  - symbol: AVAX/USDT
+    instrument_id: AVAX
+    asset_class: crypto
+    data_source: ccxt
+    exchange: kraken
+    source_symbol: AVAX/USD
+    timeframe_default: 1d
+    active: true
+  - symbol: DOT/USDT
+    instrument_id: DOT
+    asset_class: crypto
+    data_source: ccxt
+    exchange: kraken
+    source_symbol: DOT/USD
+    timeframe_default: 1d
+    active: true
